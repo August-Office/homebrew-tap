@@ -1,6 +1,6 @@
 cask "skills-atlas" do
-  version "0.1.0"
-  sha256 "b0f93d058610f12327ce866a16a048cb55b13710e88b6829ac012145b344bcd0"
+  version "0.1.1"
+  sha256 "458d4c686c0ce2cd4992b0c098deff9b2a81b472bd2e5012f88dcb52ac945735"
 
   url "https://github.com/August-Office/skills-atlas/releases/download/v#{version}/SkillsAtlas-#{version}.dmg"
   name "Skills Atlas"
