@@ -1,3 +1,5 @@
+<img src="assets/icon.png" width="96" height="96" alt="">
+
 # August Office Homebrew tap
 
 Homebrew casks for apps made by August Office.
