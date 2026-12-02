@@ -5,13 +5,11 @@
 Homebrew casks for apps made by August Office.
 
 ```sh
-brew tap august-office/tap
-brew trust august-office/tap
-brew install --cask skills-atlas
+brew install --cask august-office/tap/skills-atlas
 ```
 
-Recent Homebrew versions only load casks from taps you trust, so `brew trust` is needed once.
-Older versions don't have the command; skip that line.
+The full name adds the tap and trusts only this cask. Homebrew 6 and later refuse the short name
+`skills-atlas` until you have done that once.
 
 | Cask | App |
 |------|-----|
